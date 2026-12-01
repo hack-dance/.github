@@ -4,7 +4,7 @@
 
 We work alongside teams to turn messy documents, live data, and complicated workflows into software people can use and verify. We design the product, build the integrations, and stay through rollout.
 
-[Open-source projects](#open-source) · [Studio](https://www.hack.dance/) · [Writing](https://www.hack.dance/writing) · [Contact](https://www.hack.dance/contact)
+[Open source](#open-source) · [Studio projects](https://www.hack.dance/projects) · [Studio](https://www.hack.dance/) · [Writing](https://www.hack.dance/writing) · [Contact](https://www.hack.dance/contact)
 
 ## What we build
 
