@@ -1,22 +1,29 @@
-## hack.dance
+# Hack Dance
 
-Hack Dance designs and builds AI products and systems for messy, high-context work. Most of it sits somewhere between ambiguous information, real users, and decisions that matter.
+**An independent studio building AI products for work that doesn't fit a demo.**
 
-We work with a small number of clients at a time, usually on projects that need close collaboration, technical depth, and a tolerance for ambiguity.
+We design and ship software for teams working with messy documents, live data, and decisions people need to review. We stay close to the people using it, from the first prototype through production.
 
-### Public Projects
+[Selected work](https://www.hack.dance/oss) · [Writing](https://www.hack.dance/writing) · [Get in touch](https://www.hack.dance/contact)
 
-- [fclt](https://github.com/hack-dance/fclt) - Build, sync, and evolve AI faculties across tools and projects.
-- [hack](https://github.com/hack-dance/hack) - Run multiple local projects without port collisions.
-- [aisx](https://github.com/hack-dance/aisx) - JSX templating for structured strings and LLM prompts in TypeScript.
-- [island-ai](https://github.com/hack-dance/island-ai) - Toolkit for structured, streaming LLM systems and UI.
-- [schema-stream](https://github.com/hack-dance/schema-stream) - Schema-validated JSON stream parsing with safe partial output.
-- [zod-stream](https://github.com/hack-dance/island-ai/tree/main/public-packages/zod-stream) - Define structured streaming LLM responses with Zod.
-- [codex-bridge](https://github.com/hack-dance/codex-bridge) - Bring Codex-style workflows into other systems.
-- [instructor-js](https://github.com/567-labs/instructor-js) - Structured extraction for LLMs in TypeScript.
+## What we build
 
-### Contact
+- **AI products and workflows.** Customer-facing experiences, operator tools, and integrations with the systems teams already use.
+- **Document and data systems.** Turn complex source material into structured evidence, searchable data, and reports people can check.
+- **Developer infrastructure.** Tools for running branches and worktrees, managing coding agents, and building with model output as it streams.
 
-[hack.dance](https://hack.dance) • [@dimitrikennedy](https://x.com/dimitrikennedy) • [github.com/roodboi](https://github.com/roodboi)
+Public examples include [paidleave.ai](https://paidleave.ai), built with Moms First to help people navigate paid leave, and [education data and reporting for Mr. Holland's Opus Foundation](https://www.hack.dance/oss).
 
-Building something interesting? Email dimitri@hack.dance.
+## Start here
+
+| Project | Use it to |
+| :--- | :--- |
+| **[hack](https://github.com/hack-dance/hack)** | Run multiple branches and worktrees side by side without fighting localhost ports. |
+| **[fclt](https://github.com/hack-dance/fclt)** | Audit and sync skills and MCP configuration across coding agents. |
+| **[island-ai](https://github.com/hack-dance/island-ai)** | Build TypeScript apps around structured, streaming model output. |
+| **[schema-stream](https://github.com/hack-dance/schema-stream)** | Parse streaming JSON into schema-checked partial results. |
+| **[aisx](https://github.com/hack-dance/aisx)** | Compose prompts and other structured text with JSX and TypeScript. |
+
+See also: [Instructor JS](https://github.com/567-labs/instructor-js) for structured extraction and [llm-polyglot](https://www.npmjs.com/package/llm-polyglot) for using multiple model providers behind one interface.
+
+**Working on a problem like this?** [Tell us what you're building](https://www.hack.dance/contact).
