@@ -19,7 +19,7 @@ Public examples include [paidleave.ai](https://paidleave.ai), built with Moms Fi
 | Project | Use it to |
 | :--- | :--- |
 | **[hack](https://github.com/hack-dance/hack)** | Run multiple branches and worktrees side by side without fighting localhost ports. |
-| **[fclt](https://github.com/hack-dance/fclt)** | Audit and sync skills and MCP configuration across coding agents. |
+| **[fclt](https://github.com/hack-dance/fclt)** | Inventory skills, MCP servers, and plugins across coding agents, and review proposed changes. |
 | **[island-ai](https://github.com/hack-dance/island-ai)** | Build TypeScript apps around structured, streaming model output. |
 | **[schema-stream](https://github.com/hack-dance/schema-stream)** | Parse streaming JSON into schema-checked partial results. |
 | **[aisx](https://github.com/hack-dance/aisx)** | Compose prompts and other structured text with JSX and TypeScript. |
