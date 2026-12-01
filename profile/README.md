@@ -1,27 +1,32 @@
 # Hack Dance
 
-**An independent studio building AI products for work that doesn't fit a demo.**
+**An independent engineering studio for AI products and the systems behind them.**
 
-We design and ship software for teams working with messy documents, live data, and decisions people need to review. We stay close to the people using it, from the first prototype through production.
+We work alongside teams to turn messy documents, live data, and complicated workflows into software people can use and verify. We design the product, build the integrations, and stay through rollout.
 
-[Open-source projects](#start-here) · [Writing](https://www.hack.dance/writing) · [Get in touch](https://www.hack.dance/contact)
+[Open-source projects](#open-source) · [Studio](https://www.hack.dance/) · [Writing](https://www.hack.dance/writing) · [Contact](https://www.hack.dance/contact)
 
 ## What we build
 
-- **AI products and workflows.** Customer-facing experiences, operator tools, and integrations with the systems teams already use.
-- **Document and data systems.** Turn complex source material into structured evidence, searchable data, and reports people can check.
-- **Developer infrastructure.** Tools for running branches and worktrees, managing coding agents, and building with model output as it streams.
+- **AI products for real workflows:** customer-facing assistants, operator tools, and the handoffs between them.
+- **Document and data systems:** search, extraction, and reporting that let people trace an answer back to the source.
+- **Developer infrastructure:** reproducible project environments and ways for coding agents to improve from real work.
 
-## Start here
+## Open source
 
-| Project | Use it to |
-| :--- | :--- |
-| **[hack](https://github.com/hack-dance/hack)** | Run multiple branches and worktrees side by side without fighting localhost ports. |
-| **[fclt](https://github.com/hack-dance/fclt)** | Inventory skills, MCP servers, and plugins across coding agents, and review proposed changes. |
-| **[island-ai](https://github.com/hack-dance/island-ai)** | Build TypeScript apps around structured, streaming model output. |
-| **[schema-stream](https://github.com/hack-dance/schema-stream)** | Parse streaming JSON into schema-checked partial results. |
-| **[aisx](https://github.com/hack-dance/aisx)** | Compose prompts and other structured text with JSX and TypeScript. |
+### What we're building now
 
-See also: [Instructor JS](https://github.com/567-labs/instructor-js) for structured extraction and [llm-polyglot](https://www.npmjs.com/package/llm-polyglot) for using multiple model providers behind one interface.
+**Hack** runs the whole project from one folder checked into the repo: services, settings, encrypted secrets, and lifecycle helpers. Every branch or worktree can have its own running copy, so developers and coding agents can build and test in parallel.  
+[GitHub](https://github.com/hack-dance/hack) · [hack.foo](https://hack.foo/)
 
-**Working on a problem like this?** [Tell us what you're building](https://www.hack.dance/contact).
+**fclt** is a feedback loop for improving how AI agents work. It captures what agents learn, turns recurring problems into reviewable changes to their instructions, skills, and tools, and verifies whether those changes helped.  
+[GitHub](https://github.com/hack-dance/fclt) · [Operating guide](https://github.com/hack-dance/fclt/blob/main/docs/operating-guide.md)
+
+### Structured AI libraries
+
+- **Instructor JS** turns model responses into typed, schema-validated data in TypeScript. [GitHub](https://github.com/567-labs/instructor-js) · [Docs](https://js.useinstructor.com/)
+- **schema-stream** parses streaming JSON against a schema so an interface can use validated partial results before the response finishes. [GitHub](https://github.com/hack-dance/schema-stream) · [schema.stream](https://schema.stream/)
+- **AISX** composes prompts and other structured text with JSX and TypeScript. [GitHub](https://github.com/hack-dance/aisx)
+- **llm-polyglot** gives apps one interface across multiple model providers. [Source](https://github.com/hack-dance/island-ai/tree/main/public-packages/llm-client) · [npm](https://www.npmjs.com/package/llm-polyglot)
+
+**Dimitri Kennedy** · [GitHub @roodboi](https://github.com/roodboi) · [X / Twitter @dimitrikennedy](https://x.com/dimitrikennedy)
